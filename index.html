@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Hayase<span>zy</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#Project">Project</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="Role">Desain UI/UX</p>
+      <h1>Hi, I'm <span>Hafizh Andhika Putra</span></h1>
+      <h2>From Indonesia</h2>
+    </div>
+    <div class="hero-img">
+      <!--<img src="hayase.jpg" alt="Foto Profil">-->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-container">
+      
+      <!-- Foto -->
+      <div class="about-img">
+        <img src="22.jpg" alt="Foto Profil">
+      </div>
+
+      <!-- Konten -->
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+          Saya lahir di Bandung pada bulan Juni 2006 dan saat ini sedang menempuh pendidikan jenjang Diploma di jurusan Teknik Informatika,
+          Politeknik Negeri Bandung — salah satu kampus unggulan di bidang teknik.
+          Sejak awal, saya memiliki cita-cita menjadi seorang programmer, 
+          namun seiring perjalanan belajar, ketertarikan saya berkembang ke bidang UI/UX..
+        </p>
+
+        <!-- Tabs pakai radio -->
+        <div class="tabs">
+          <input type="radio" id="tab-skills" name="tab" checked>
+          <label for="tab-skills">Skills</label>
+
+          <input type="radio" id="tab-education" name="tab">
+          <label for="tab-education">Education</label>
+
+          <!-- Konten Skills -->
+          <div class="tab-content" id="content-skills">
+            <p><span class="highlight">UI/UX:</span> Designing Web</p>
+            <p><span class="highlight">Web Development:</span> Web App Development</p>
+            <p><span class="highlight">Programming:</span> Java, Phyton, C</p>
+          </div>
+
+          <!-- Konten Education -->
+          <div class="tab-content" id="content-education">
+            <p><span class="edu-year">2011 - 2018</span> SD Negeri 090 Cibiru</p>
+            <p><span class="edu-year">2018 - 2021</span> SMP Negeri 1 Cileunyi</p>
+            <p><span class="edu-year">2021 - 2024</span> SMA Negeri 24 Bandung</p>
+            <p><span class="edu-year">2024 - Now</span> Politeknik Negeri Bandung</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Section -->
+  <section class="Project" id="Project">
+    <h2>Project</h2>
+    <div class="portfolio-list">
+      <div class="card">
+        <img src="proyek 1.png" alt="Project 1">
+        <p>Project 1 - Pengembangan Aplikasi Perkantoran</p>
+      </div>
+      <div class="card">
+        <img src="proyek 2.png" alt="Project 2">
+        <p>Project 2 - Pengembangan Aplikasi Berbasis Library</p>
+      </div>
+      <div class="card">
+        <img src="cafe dine in.jpg" alt="Project 3">
+        <p>Project 1.1 - Aplikasi Cafe Dine In</p>
+      </div>
+      <div class="card">
+        <img src="to do list.jpg" alt="Project 4">
+        <p>Project 2.1 - Aplikasi To Do List</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+
+  <!-- Icon Social -->
+  <div class="contact-icons">
+    <a href="mailto:hafizhandika304@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://github.com/Hayaseeonly" target="_blank"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.instagram.com/hpisprtaa?igsh=MXF4ZXd1Zjc3ZHcwdg==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://wa.me/qr/BTFB6SIFYJV6O1" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+
+  <!-- Form Pesan -->
+  <form class="contact-form" action="https://formspree.iofmessagehayase" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+
+</body>
+</html>
